@@ -9,8 +9,8 @@ else:
 if os.getenv("ANDROID_HOME"):
     ANDROID_HOME = True
 else:
-    print("No Android SDK installation found !")
-    ANDROID_HOME = False
+    print("No Android SDK installation found ! Assuming apktool can work without it.")
+    ANDROID_HOME = True
 
 if JAVA_HOME and ANDROID_HOME:
     import subprocess
